@@ -1,0 +1,293 @@
+{
+  "evaluated_at": "2026-12-09T11:59:18.376926+00:00",
+  "remaining_10_scripts_docs": {
+    "languages_tested": 10,
+    "all_pdf_valid": true,
+    "all_docx_valid": true,
+    "details": [
+      {
+        "language_code": "as",
+        "language_name": "Assamese",
+        "direction": "ltr",
+        "pdf_bytes": 61669,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36852,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "brx",
+        "language_name": "Bodo",
+        "direction": "ltr",
+        "pdf_bytes": 63691,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36869,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "doi",
+        "language_name": "Dogri",
+        "direction": "ltr",
+        "pdf_bytes": 63333,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36866,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "kok",
+        "language_name": "Konkani",
+        "direction": "ltr",
+        "pdf_bytes": 61555,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36844,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "mai",
+        "language_name": "Maithili",
+        "direction": "ltr",
+        "pdf_bytes": 63432,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36873,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "mr",
+        "language_name": "Marathi",
+        "direction": "ltr",
+        "pdf_bytes": 62675,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36871,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "ne",
+        "language_name": "Nepali",
+        "direction": "ltr",
+        "pdf_bytes": 63931,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36883,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "sa",
+        "language_name": "Sanskrit",
+        "direction": "ltr",
+        "pdf_bytes": 62118,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36848,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "tcy",
+        "language_name": "Tulu (Kannada script)",
+        "direction": "ltr",
+        "pdf_bytes": 64832,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36875,
+        "docx_roundtrip_ok": true
+      },
+      {
+        "language_code": "kfa",
+        "language_name": "Kodava (Kannada script)",
+        "direction": "ltr",
+        "pdf_bytes": 64710,
+        "pdf_pages": 1,
+        "pdf_valid": true,
+        "docx_bytes": 36871,
+        "docx_roundtrip_ok": true
+      }
+    ]
+  },
+  "gemini_outage_simulation": {
+    "invalid_or_missing_key": {
+      "crashed": false,
+      "offline_fallback_used": false,
+      "keys_returned": [
+        "action_reason_en",
+        "action_reason_kn",
+        "department_name_en",
+        "department_name_kn",
+        "rule_verified",
+        "service_code",
+        "service_name_en",
+        "service_name_kn",
+        "sla_days",
+        "suggested_action",
+        "suggested_letter_title_en",
+        "suggested_letter_title_kn"
+      ]
+    },
+    "http_429_rate_limit": {
+      "generate_raised_cleanly_for_orchestrator_fallback": true,
+      "classify_intent_fallback_intact": false,
+      "circuit_breaker_state": "HALF_OPEN"
+    },
+    "http_503_unavailable": {
+      "generate_raised_cleanly_for_orchestrator_fallback": true,
+      "classify_intent_fallback_intact": false,
+      "circuit_breaker_state": "HALF_OPEN"
+    },
+    "network_timeout": {
+      "generate_raised_cleanly_for_orchestrator_fallback": true,
+      "classify_intent_fallback_intact": false,
+      "circuit_breaker_state": "HALF_OPEN"
+    },
+    "circuit_breaker_lifecycle": {
+      "after_failures": {
+        "provider": "google-genai",
+        "model": "gemini-2.5-flash",
+        "configured": true,
+        "circuit_state": "OPEN",
+        "consecutive_failures": 3,
+        "cooldown_remaining_seconds": 30.0,
+        "total_fallback_events": 11,
+        "last_error": "503 UNAVAILABLE"
+      },
+      "after_reset": {
+        "provider": "google-genai",
+        "model": "gemini-2.5-flash",
+        "configured": true,
+        "circuit_state": "CLOSED",
+        "consecutive_failures": 0,
+        "cooldown_remaining_seconds": 0.0,
+        "total_fallback_events": 11,
+        "last_error": null
+      },
+      "recovered_closed": true
+    }
+  },
+  "performance": {
+    "cold_health_ms": 1.82,
+    "sakala_cold_ms": 5.28,
+    "sakala_warm_median_ms": 2.16,
+    "sakala_warm_p95_ms": 2.58,
+    "transparency_index_cold_ms": 1.17,
+    "transparency_index_warm_median_ms": 1.03,
+    "concurrent_20_req_errors": 0,
+    "concurrent_20_req_median_ms": 18.35,
+    "concurrent_20_req_p95_ms": 20.74
+  },
+  "browser_e2e": {
+    "browser": "Google Chrome (Headless via Playwright executable_path)",
+    "workflows_passed": {
+      "landing_loaded": true,
+      "citizen_login_and_dashboard": true,
+      "sakala_checker_rendered": true,
+      "rbac_citizen_blocked_from_admin": true,
+      "oversight_dashboard_loaded": true,
+      "oversight_assistant_no_sql_leak": true,
+      "mobile_390px_rendered": true,
+      "admin_dashboard_loaded": true,
+      "keyboard_tab_focus_works": true
+    },
+    "all_workflows_passed": true,
+    "console_error_count": 0,
+    "console_errors": [],
+    "page_error_count": 0,
+    "http_500_count": 0,
+    "screenshots_saved": [
+      "01_landing_desktop.png",
+      "02_citizen_dashboard.png",
+      "03_sakala_checker.png",
+      "04_oversight_dashboard.png",
+      "05_oversight_assistant.png",
+      "06_mobile_transparency_index.png",
+      "07_admin_dashboard.png"
+    ]
+  },
+  "accessibility_dom_audit": [
+    {
+      "lang": "kn",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 4,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Landing (Desktop)"
+    },
+    {
+      "lang": "kn",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 2,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Citizen Dashboard"
+    },
+    {
+      "lang": "kn",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 1,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Citizen Sakala Checker"
+    },
+    {
+      "lang": "en",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 2,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Oversight Dashboard"
+    },
+    {
+      "lang": "en",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 1,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Oversight Analytics Assistant"
+    },
+    {
+      "lang": "en",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 2,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Oversight Transparency Index (Mobile 390px)"
+    },
+    {
+      "lang": "en",
+      "dir": "ltr",
+      "title": "Janadrishti (ಜನದೃಷ್ಟಿ) – GenAI for Governance Transparency",
+      "headings": 1,
+      "imgsMissingAlt": 0,
+      "unlabeledBtns": 0,
+      "unlabeledInputs": 0,
+      "horizontalOverflowPx": 0,
+      "overflowX": false,
+      "page": "Admin Dashboard"
+    }
+  ]
+}

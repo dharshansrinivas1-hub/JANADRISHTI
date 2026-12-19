@@ -1,0 +1,218 @@
+[
+  {
+    "id": "CHAL-000",
+    "category": "SERVICE_DELAY",
+    "language": "en",
+    "text": "Months have gone by after filing for birth record endorsement and zero file progression happened past clerk desk."
+  },
+  {
+    "id": "CHAL-001",
+    "category": "SERVICE_DELAY",
+    "language": "kn",
+    "text": "ನನ್ನ ಕುಟುಂಬ ಪಡಿತರ ಚೀಟಿ ತಿದ್ದುಪಡಿ ಕೆಲಸ ಎರಡು ತಿಂಗಳಾದರೂ ಮುಗಿದೇ ಇಲ್ಲ."
+  },
+  {
+    "id": "CHAL-002",
+    "category": "SERVICE_DELAY",
+    "language": "kn-latn",
+    "text": "2 months ayitu caste card apply madi innu kai ge siglilla sakala date kuda datide."
+  },
+  {
+    "id": "CHAL-003",
+    "category": "REPEATED_OFFICE_VISITS",
+    "language": "en",
+    "text": "Each Friday I commute 25 km to taluk building only to hear the dealing hand is out on field tour."
+  },
+  {
+    "id": "CHAL-004",
+    "category": "REPEATED_OFFICE_VISITS",
+    "language": "kn",
+    "text": "ವಾರಕ್ಕೆ ಎರಡು ಸಲ ತಾಲ್ಲೂಕು ಕಚೇರಿಗೆ ಬಂದು ಕಾದರೂ ಕಡತ ಮುಂದಕ್ಕೆ ಹೋಗುತ್ತಿಲ್ಲ."
+  },
+  {
+    "id": "CHAL-005",
+    "category": "REPEATED_OFFICE_VISITS",
+    "language": "kn-latn",
+    "text": "Nalku baari kacherige bandu hodaru innond dina banni antha tirugisuttiddare."
+  },
+  {
+    "id": "CHAL-006",
+    "category": "APPLICATION_STATUS_UNAVAILABLE",
+    "language": "en",
+    "text": "Receipt reference shows invalid JSON screen whenever tracking progress online and helpdesk lacks desk code."
+  },
+  {
+    "id": "CHAL-007",
+    "category": "APPLICATION_STATUS_UNAVAILABLE",
+    "language": "kn",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಹಾಕಿದರೆ ವೆಬ್‌ನಲ್ಲಿ ಏನೂ ಮಾಹಿತಿ ಬರುತ್ತಿಲ್ಲ, ಫೈಲ್ ಎಲ್ಲಿದೆ ಗೊತ್ತಾಗುತ್ತಿಲ್ಲ."
+  },
+  {
+    "id": "CHAL-008",
+    "category": "APPLICATION_STATUS_UNAVAILABLE",
+    "language": "kn-latn",
+    "text": "GSC number kottaru net nalli stage yavudu antha torstilla empty ide."
+  },
+  {
+    "id": "CHAL-009",
+    "category": "UNEXPLAINED_REJECTION",
+    "language": "en",
+    "text": "File abruptly marked closed negatively without issuing speaking endorsement or identifying defect."
+  },
+  {
+    "id": "CHAL-010",
+    "category": "UNEXPLAINED_REJECTION",
+    "language": "kn",
+    "text": "ಒಂದೇ ಒಂದು ಹಿಂಬರಹವೂ ಇಲ್ಲದೆ ನನ್ನ ಅರ್ಜಿಯನ್ನು ತಿರಸ್ಕರಿಸಿ ಮುಚ್ಚಿಬಿಟ್ಟಿದ್ದಾರೆ."
+  },
+  {
+    "id": "CHAL-011",
+    "category": "UNEXPLAINED_REJECTION",
+    "language": "kn-latn",
+    "text": "Yavude reason barade application close madbittiddare portal nalli."
+  },
+  {
+    "id": "CHAL-012",
+    "category": "DOCUMENT_VERIFICATION_ISSUE",
+    "language": "en",
+    "text": "Dealing official insists on 1985 ancestral RTC extract despite uploaded digital Bhoomi ownership folio."
+  },
+  {
+    "id": "CHAL-013",
+    "category": "DOCUMENT_VERIFICATION_ISSUE",
+    "language": "kn",
+    "text": "ಡಿಜಿಟಲ್ ಆರ್‌ಟಿಸಿ ಕೊಟ್ಟಿದ್ದರೂ ಹಳೆಯ ಮೂಲ ಪಹಣಿ ಬೇಕೇ ಬೇಕು ಎಂದು ತಡೆಹಿಡಿದಿದ್ದಾರೆ."
+  },
+  {
+    "id": "CHAL-014",
+    "category": "DOCUMENT_VERIFICATION_ISSUE",
+    "language": "kn-latn",
+    "text": "Aadhaar card haakidru mismatch antha hold madiddare verification table nalli."
+  },
+  {
+    "id": "CHAL-015",
+    "category": "TECHNICAL_PORTAL_ISSUE",
+    "language": "en",
+    "text": "Authentication token loops infinitely right after DSC signature dialogue when submitting building drawing."
+  },
+  {
+    "id": "CHAL-016",
+    "category": "TECHNICAL_PORTAL_ISSUE",
+    "language": "kn",
+    "text": "ಇ-ಸಹಿ ಮಾಡುವಾಗ ಬ್ರೌಸರ್ ಹ್ಯಾಂಗ್ ಆಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಪೂರ್ಣವಾಗುತ್ತಿಲ್ಲ."
+  },
+  {
+    "id": "CHAL-017",
+    "category": "TECHNICAL_PORTAL_ISSUE",
+    "language": "kn-latn",
+    "text": "Login OTP baralla mathu PDF attach maduva button kelasa madtilla."
+  },
+  {
+    "id": "CHAL-018",
+    "category": "PROCEDURAL_COMPLEXITY",
+    "language": "en",
+    "text": "Revenue and urban town planning offices pass file back and forth arguing who holds issuing authority."
+  },
+  {
+    "id": "CHAL-019",
+    "category": "PROCEDURAL_COMPLEXITY",
+    "language": "kn",
+    "text": "ಯಾವ ಇಲಾಖೆಗೆ ಮೊದಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು ಎಂಬ ನಿಯಮವೇ ಎರಡು ಕಡೆ ಬೇರೆ ಬೇರೆಯಾಗಿದೆ."
+  },
+  {
+    "id": "CHAL-020",
+    "category": "PROCEDURAL_COMPLEXITY",
+    "language": "kn-latn",
+    "text": "Two offices madhya rule confusion ide yavudu first step antha gothagtilla."
+  },
+  {
+    "id": "CHAL-021",
+    "category": "COMMUNICATION_GAP",
+    "language": "en",
+    "text": "Left five voicemails on notified appellate phone line and emailed grievance cell without single response."
+  },
+  {
+    "id": "CHAL-022",
+    "category": "COMMUNICATION_GAP",
+    "language": "kn",
+    "text": "ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿದರೆ ಯಾರೂ ಫೋನ್ ಎತ್ತುತ್ತಿಲ್ಲ, ಪತ್ರಕ್ಕೂ ಉತ್ತರವಿಲ್ಲ."
+  },
+  {
+    "id": "CHAL-023",
+    "category": "COMMUNICATION_GAP",
+    "language": "kn-latn",
+    "text": "Helpline ring agutte aadre yaru mathadalla mail kuda reply illa."
+  },
+  {
+    "id": "CHAL-024",
+    "category": "SERVICE_ACCESSIBILITY",
+    "language": "en",
+    "text": "Ground floor e-kiosk shutter stays locked forcing elderly pension applicants up steep stairs."
+  },
+  {
+    "id": "CHAL-025",
+    "category": "SERVICE_ACCESSIBILITY",
+    "language": "kn",
+    "text": "ವೃದ್ಧರಿಗೆ ಮತ್ತು ದಿವ್ಯಾಂಗರಿಗೆ ಕಚೇರಿಯ ಮೊದಲ ಮಹಡಿ ಹತ್ತಲು ಲಿಫ್ಟ್ ಅಥವಾ ಸಹಾಯಕರೇ ಇಲ್ಲ."
+  },
+  {
+    "id": "CHAL-026",
+    "category": "SERVICE_ACCESSIBILITY",
+    "language": "kn-latn",
+    "text": "Halligala jana barokke gramsabha center close ide wheelchair darinu illa."
+  },
+  {
+    "id": "CHAL-027",
+    "category": "MANUAL_PROCESS_DEPENDENCY",
+    "language": "en",
+    "text": "Supervisor refused digital PDF acknowledgement and ordered blue bound docket with carbon-copy register entry."
+  },
+  {
+    "id": "CHAL-028",
+    "category": "MANUAL_PROCESS_DEPENDENCY",
+    "language": "kn",
+    "text": "ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಇದ್ದರೂ ಕೈಯಲ್ಲಿ ಬರೆದ ರಿಜಿಸ್ಟರ್ ಪುಸ್ತಕದಲ್ಲಿ ಸಹಿ ಹಾಕಲು ಒತ್ತಾಯಿಸುತ್ತಾರೆ."
+  },
+  {
+    "id": "CHAL-029",
+    "category": "MANUAL_PROCESS_DEPENDENCY",
+    "language": "kn-latn",
+    "text": "Online submit madidru hard copy bundle matte manual register entry kelthare."
+  },
+  {
+    "id": "CHAL-030",
+    "category": "PAYMENT_OR_FEE_ISSUE",
+    "language": "en",
+    "text": "Treasury Khajane-II debited Rs 250 twice yet application form demands fresh payment before unlock."
+  },
+  {
+    "id": "CHAL-031",
+    "category": "PAYMENT_OR_FEE_ISSUE",
+    "language": "kn",
+    "text": "ಖಜಾನೆ ಪಾವತಿ ಯಶಸ್ವಿಯಾದರೂ ಹಣ ಪಾವತಿಯಾಗಿಲ್ಲ ಎಂದು ಮತ್ತೆ ಶುಲ್ಕ ಕೇಳುತ್ತಿದೆ."
+  },
+  {
+    "id": "CHAL-032",
+    "category": "PAYMENT_OR_FEE_ISSUE",
+    "language": "kn-latn",
+    "text": "UPI inda double fee cut aagide aadre challan unpaid antha torstide."
+  },
+  {
+    "id": "CHAL-033",
+    "category": "OTHER_ADMINISTRATIVE_ISSUE",
+    "language": "en",
+    "text": "Token queue speaker in waiting shed malfunctions making elderly citizens miss turn announcements."
+  },
+  {
+    "id": "CHAL-034",
+    "category": "OTHER_ADMINISTRATIVE_ISSUE",
+    "language": "kn",
+    "text": "ಕಾಯುವ ಕೊಠಡಿಯಲ್ಲಿ ಟೋಕನ್ ಸಂಖ್ಯೆ ಪ್ರದರ್ಶನ ಫಲಕ ಹಾಗೂ ಫ್ಯಾನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ."
+  },
+  {
+    "id": "CHAL-035",
+    "category": "OTHER_ADMINISTRATIVE_ISSUE",
+    "language": "kn-latn",
+    "text": "Waiting hall nalli kudiyuva neeru mathu kuthukolloke bench vyavasthe sari illa."
+  }
+]

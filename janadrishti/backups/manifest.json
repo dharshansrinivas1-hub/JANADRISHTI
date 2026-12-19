@@ -1,0 +1,29 @@
+{
+  "backups": [
+    {
+      "filename": "janadrishti_phase10_verified_20261209T114116Z.db",
+      "created_at": "2026-12-09T11:41:16.355680+00:00",
+      "tag": "phase10_verified",
+      "size_bytes": 1912832,
+      "sha256": "2c838b7eb57cd0177045070ea4fa713e23454b6ee88fb1b9901757a1e3a8d462",
+      "integrity_check": "ok",
+      "table_count": 46,
+      "total_rows": 166,
+      "non_destructive_restore_verified": true,
+      "pruned_old_auto_backups": []
+    },
+    {
+      "filename": "janadrishti_v1.0.0-academic_20261209T122009Z.db",
+      "created_at": "2026-12-09T12:20:09.886142+00:00",
+      "tag": "v1.0.0-academic",
+      "size_bytes": 1912832,
+      "sha256": "2c838b7eb57cd0177045070ea4fa713e23454b6ee88fb1b9901757a1e3a8d462",
+      "integrity_check": "ok",
+      "table_count": 46,
+      "total_rows": 166,
+      "non_destructive_restore_verified": true,
+      "pruned_old_auto_backups": []
+    }
+  ],
+  "last_updated": "2026-12-09T12:20:09.886142+00:00"
+}

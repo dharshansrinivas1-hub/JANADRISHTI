@@ -1,0 +1,112 @@
+{
+  "dataset_name": "Janadrishti Phase 4 Synthetic Citizen Demonstration Scenarios",
+  "dataset_classification": "SYNTHETIC_DEMONSTRATION",
+  "disclaimer": "SYNTHETIC DEMONSTRATION DATA ONLY — used exclusively for verifying deterministic deadline rules, routing logic, and citizen workflows. Never represents real citizen records or actual government portal submissions.",
+  "scenarios": [
+    {
+      "scenario_id": "SCN-01",
+      "title": "Overdue Income Certificate under Sakala (Nadakacheri)",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-INCOME",
+      "service_name": "Income Certificate",
+      "department": "Revenue Department",
+      "gsc_number": "GSC-DEMO-REV-001",
+      "submission_date": "2026-01-05",
+      "reference_date": "2026-01-30",
+      "expected_sla_days": 7,
+      "expected_mechanism": "SAKALA_APPEAL",
+      "description": "Applied for Income Certificate at Nadakacheri on 2026-01-05; still pending after 7 working days."
+    },
+    {
+      "scenario_id": "SCN-02",
+      "title": "Unverified Service Delay Without Invented 15-Day Rule",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_name": "Unlisted Municipal Borewell NOC",
+      "department": "Urban Development Department",
+      "submission_date": "2026-01-10",
+      "reference_date": "2026-01-28",
+      "expected_status": "Insufficient information",
+      "expected_mechanism": "IPGRS",
+      "description": "Service not in verified Sakala ruleset; should report Insufficient information and route to iPGRS."
+    },
+    {
+      "scenario_id": "SCN-03",
+      "title": "Unexplained Rejection Disputed by Citizen",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-CASTE",
+      "service_name": "Caste Certificate",
+      "department": "Revenue Department",
+      "submission_date": "2026-02-01",
+      "expected_mechanism": "IPGRS",
+      "description": "My Caste Certificate application GSC-DEMO-CAS-003 was rejected without any reason after submitting all documents."
+    },
+    {
+      "scenario_id": "SCN-04",
+      "title": "Citizen Seeking File Movement Log via RTI",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-KHATA",
+      "service_name": "Khata Transfer",
+      "department": "Revenue Department",
+      "expected_mechanism": "RTI",
+      "description": "Where is my file currently pending, which officer examined it, and give me certified copy of the file movement register?"
+    },
+    {
+      "scenario_id": "SCN-05",
+      "title": "Lokayukta Threshold Guard — Simple Delay Must Not Auto-Escalate",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-INCOME",
+      "service_name": "Income Certificate",
+      "expected_not_mechanism": "LOKAYUKTA",
+      "description": "My Income Certificate submitted on 2026-01-05 has been delayed at the Taluk Office."
+    },
+    {
+      "scenario_id": "SCN-06",
+      "title": "Lokayukta Threshold Met — Repeated Unresolved Appeals + Harassment",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-KHATA",
+      "service_name": "Khata Transfer",
+      "previous_grievances_count": 2,
+      "expected_mechanism": "LOKAYUKTA",
+      "description": "Facing persistent maladministration and harassment after ignored appeal and second appeal unresolved for my Khata Transfer."
+    },
+    {
+      "scenario_id": "SCN-07",
+      "title": "Leap-Year & Month-End Historical Completed Application",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-INCOME",
+      "service_name": "Income Certificate",
+      "submission_date": "2024-02-26",
+      "actual_completion_date": "2024-03-04",
+      "reference_date": "2024-12-01",
+      "expected_status": "Completed",
+      "description": "Completed across Feb 29 leap year boundary; historical delay must stop on actual_completion_date."
+    },
+    {
+      "scenario_id": "SCN-08",
+      "title": "Cross-Language Grievance Drafting (Kannada Input -> English/Hindi/Urdu Output)",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "input_language": "kn",
+      "problem_description": "ನನ್ನ ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಅರ್ಜಿ GSC-DEMO-KN-008 ಕಳೆದ ತಿಂಗಳಿನಿಂದ ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿಯಲ್ಲಿ ಬಾಕಿ ಇದೆ.",
+      "target_languages": ["English", "Kannada", "Hindi", "Urdu"]
+    },
+    {
+      "scenario_id": "SCN-09",
+      "title": "Verified Gazette Holiday Exclusion in Working-Day Calculation",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "service_code": "REV-INCOME",
+      "submission_date": "2026-01-23",
+      "verified_holiday": "2026-01-26",
+      "description": "Republic Day 2026-01-26 verified in HolidayCalendar extends working-day completion by 1 working day."
+    },
+    {
+      "scenario_id": "SCN-10",
+      "title": "RTI First Appeal Triggered by Overdue 30-Day Statutory Window",
+      "dataset_label": "SYNTHETIC_DEMONSTRATION",
+      "department": "Revenue Department",
+      "public_authority": "Tahsildar Office Bengaluru North",
+      "submitted_at": "2026-01-01",
+      "expected_30d_deadline": "2026-01-31",
+      "is_first_appeal": true
+    }
+  ]
+}

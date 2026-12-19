@@ -1,0 +1,38 @@
+[
+  {
+    "file_ref_pseudo": "SYNTH-FILE-2026-9001",
+    "workflow_code": "WF-REV-INCOME-SYNTH-V1",
+    "stage_id": "RECEIVED",
+    "stage_order": 1,
+    "event_timestamp": "2026-10-05T09:15:00",
+    "entry_timestamp": "2026-10-05T09:15:00",
+    "exit_timestamp": "2026-10-05T16:30:00",
+    "officer_role": "Nadakacheri Counter",
+    "exception_ref": "",
+    "office_code": "KA-MYS-URB-REV"
+  },
+  {
+    "file_ref_pseudo": "SYNTH-FILE-2026-9001",
+    "workflow_code": "WF-REV-INCOME-SYNTH-V1",
+    "stage_id": "VA_VERIFICATION",
+    "stage_order": 2,
+    "event_timestamp": "2026-10-06T10:00:00",
+    "entry_timestamp": "2026-10-06T10:00:00",
+    "exit_timestamp": "2026-10-08T15:00:00",
+    "officer_role": "Village Accountant",
+    "exception_ref": "",
+    "office_code": "KA-MYS-URB-REV"
+  },
+  {
+    "file_ref_pseudo": "SYNTH-FILE-2026-9001",
+    "workflow_code": "WF-REV-INCOME-SYNTH-V1",
+    "stage_id": "TAHSILDAR_APPROVAL",
+    "stage_order": 3,
+    "event_timestamp": "2026-10-09T11:00:00",
+    "entry_timestamp": "2026-10-09T11:00:00",
+    "exit_timestamp": "2026-10-09T17:15:00",
+    "officer_role": "Tahsildar",
+    "exception_ref": "",
+    "office_code": "KA-MYS-URB-REV"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "version": "v1.0.2-academic",
+  "created_at": "2026-12-09T20:13:52.409817+00:00",
+  "archive": "janadrishti_v1.0.2-academic_20261209T201351Z.zip",
+  "size_bytes": 19528424,
+  "sha256": "51d82949f5aeb5201acebacb167255b6bfb3b1df898a5adaa81d250beeafd444",
+  "python_version": "3.13.5",
+  "alembic_head": "010_user_security_password_management",
+  "key_dependencies": {
+    "fastapi": "0.139.0",
+    "sqlalchemy": "2.0.51",
+    "alembic": "1.20.1",
+    "PyJWT": "2.15.1",
+    "pydantic": "2.13.4",
+    "google-genai": "3.8.0",
+    "scikit-learn": "1.9.1",
+    "fpdf2": "2.9.0",
+    "python-docx": "1.2.0"
+  },
+  "included_file_count": 420,
+  "excluded_file_count": 15606,
+  "secret_scan_hits": [],
+  "clean_release": true
+}

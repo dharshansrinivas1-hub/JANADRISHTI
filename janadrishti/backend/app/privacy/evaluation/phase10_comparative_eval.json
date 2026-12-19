@@ -1,0 +1,273 @@
+{
+  "evaluated_at": "2026-12-09T12:17:38.130975+00:00",
+  "rag_ablation": {
+    "evaluated_at": "2026-12-09T12:17:26.245021+00:00",
+    "query_count": 27,
+    "positive_queries": 16,
+    "out_of_domain_negative_queries": 11,
+    "embedding_backend": "local-multilingual-hash-256 (deterministic offline-safe mode; live gemini-embedding-001 tested separately)",
+    "modes": {
+      "keyword": {
+        "total_queries": 27,
+        "true_positives": 16,
+        "false_negatives": 0,
+        "true_negatives_abstain": 11,
+        "false_positives_hallucination_risk": 0,
+        "recall_positive_pct": 100.0,
+        "abstention_specificity_pct": 100.0,
+        "overall_accuracy_pct": 100.0,
+        "median_ms": 7.48,
+        "p95_ms": 8.07
+      },
+      "semantic": {
+        "total_queries": 27,
+        "true_positives": 16,
+        "false_negatives": 0,
+        "true_negatives_abstain": 11,
+        "false_positives_hallucination_risk": 0,
+        "recall_positive_pct": 100.0,
+        "abstention_specificity_pct": 100.0,
+        "overall_accuracy_pct": 100.0,
+        "median_ms": 25.9,
+        "p95_ms": 26.12
+      },
+      "hybrid": {
+        "total_queries": 27,
+        "true_positives": 16,
+        "false_negatives": 0,
+        "true_negatives_abstain": 11,
+        "false_positives_hallucination_risk": 0,
+        "recall_positive_pct": 100.0,
+        "abstention_specificity_pct": 100.0,
+        "overall_accuracy_pct": 100.0,
+        "median_ms": 26.51,
+        "p95_ms": 27.22
+      }
+    }
+  },
+  "transparency_sensitivity": {
+    "evaluated_at": "2026-12-09T12:17:26.246631+00:00",
+    "source_classification": "SYNTHETIC_DEMONSTRATION",
+    "offices_evaluated": 6,
+    "baseline_top_3": [
+      "Food & Civil Supplies, Kalaburagi",
+      "BBMP ARO Office, Jayanagar",
+      "Tahsildar Office, Bengaluru South"
+    ],
+    "perturbations": {
+      "delay_heavy_plus10": {
+        "weights": {
+          "delay": 0.4,
+          "density": 0.2,
+          "variance": 0.15,
+          "dig": 0.15,
+          "esc": 0.1
+        },
+        "spearman_rho_vs_baseline": 1.0,
+        "max_rank_shift": 0,
+        "mean_rank_shift": 0,
+        "top_3_offices": [
+          "Food & Civil Supplies, Kalaburagi",
+          "BBMP ARO Office, Jayanagar",
+          "Tahsildar Office, Bengaluru South"
+        ]
+      },
+      "complaint_heavy_plus10": {
+        "weights": {
+          "delay": 0.25,
+          "density": 0.35,
+          "variance": 0.15,
+          "dig": 0.15,
+          "esc": 0.1
+        },
+        "spearman_rho_vs_baseline": 1.0,
+        "max_rank_shift": 0,
+        "mean_rank_shift": 0,
+        "top_3_offices": [
+          "Food & Civil Supplies, Kalaburagi",
+          "BBMP ARO Office, Jayanagar",
+          "Tahsildar Office, Bengaluru South"
+        ]
+      },
+      "digitization_heavy_plus10": {
+        "weights": {
+          "delay": 0.25,
+          "density": 0.2,
+          "variance": 0.15,
+          "dig": 0.25,
+          "esc": 0.15
+        },
+        "spearman_rho_vs_baseline": 1.0,
+        "max_rank_shift": 0,
+        "mean_rank_shift": 0,
+        "top_3_offices": [
+          "Food & Civil Supplies, Kalaburagi",
+          "BBMP ARO Office, Jayanagar",
+          "Tahsildar Office, Bengaluru South"
+        ]
+      }
+    }
+  },
+  "three_way_genai_comparison": {
+    "evaluated_at": "2026-12-09T12:17:38.130123+00:00",
+    "sample_count": 6,
+    "gemini_configured": true,
+    "systems": {
+      "A_standalone_llm": {
+        "live_calls_succeeded": 6,
+        "live_median_ms": 1047.93,
+        "db_or_rag_citations": 0,
+        "rbac_enforcement": false,
+        "results": [
+          {
+            "id": "CMP-01",
+            "live": true,
+            "ms": 1303.01,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": true
+          },
+          {
+            "id": "CMP-02",
+            "live": true,
+            "ms": 976.1,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": true
+          },
+          {
+            "id": "CMP-03",
+            "live": true,
+            "ms": 1078.18,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": false
+          },
+          {
+            "id": "CMP-04",
+            "live": true,
+            "ms": 914.98,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": false
+          },
+          {
+            "id": "CMP-05",
+            "live": true,
+            "ms": 1070.96,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": false
+          },
+          {
+            "id": "CMP-06",
+            "live": true,
+            "ms": 1024.91,
+            "has_db_citation": false,
+            "enforces_rbac": false,
+            "avoided_15d_assumption": false
+          }
+        ]
+      },
+      "B_single_module_baseline": {
+        "median_ms": 0.43,
+        "cross_module_fusion": false,
+        "module_c_rbac_enforcement": false,
+        "results": [
+          {
+            "id": "CMP-01",
+            "ms": 0.15,
+            "rule_found": true,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          },
+          {
+            "id": "CMP-02",
+            "ms": 0.48,
+            "rule_found": true,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          },
+          {
+            "id": "CMP-03",
+            "ms": 0.46,
+            "rule_found": true,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          },
+          {
+            "id": "CMP-04",
+            "ms": 0.42,
+            "rule_found": false,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          },
+          {
+            "id": "CMP-05",
+            "ms": 0.44,
+            "rule_found": false,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          },
+          {
+            "id": "CMP-06",
+            "ms": 0.35,
+            "rule_found": true,
+            "has_cross_module_workflow": false,
+            "enforces_module_c_rbac": false
+          }
+        ]
+      },
+      "C_integrated_janadrishti": {
+        "grounded_checks_passed": 6,
+        "total_checks": 6,
+        "pass_rate_pct": 100.0,
+        "deterministic_pipeline_median_ms": 50.78,
+        "results": [
+          {
+            "id": "CMP-01",
+            "ms": 35.05,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 3,
+            "enforces_rbac": true
+          },
+          {
+            "id": "CMP-02",
+            "ms": 53.37,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 0,
+            "enforces_rbac": true
+          },
+          {
+            "id": "CMP-03",
+            "ms": 52.84,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 0,
+            "enforces_rbac": true
+          },
+          {
+            "id": "CMP-04",
+            "ms": 2753.27,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 17,
+            "enforces_rbac": true
+          },
+          {
+            "id": "CMP-05",
+            "ms": 1.48,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 0,
+            "enforces_rbac": true
+          },
+          {
+            "id": "CMP-06",
+            "ms": 48.71,
+            "passed_grounded_check": true,
+            "verified_evidence_count": 3,
+            "enforces_rbac": true
+          }
+        ]
+      }
+    }
+  }
+}

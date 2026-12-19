@@ -1,0 +1,28 @@
+# JANADRISHTI — Account Security Enhancement Report (`v1.0.2-academic`)
+
+**Generated:** 2026-12-10  
+**Scope:** Comprehensive duplicate account prevention, email normalization, strong passphrase hashing without 72-byte truncation, self-service password changes across all three portals, admin-assisted credential recovery with re-authentication, verified recovery-status honesty, and multilingual UI integration (`620` keys across `25` packs).
+
+## 1. Duplicate Account & Identifier Uniqueness Controls
+
+| Layer | File / Target | Enforced Rule |
+|---|---|---|
+| Schema & Normalization | [schemas.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/schemas.py), [utils.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/auth/utils.py) | Trims whitespace and lowercases all email addresses (`normalize_email`); normalizes optional `mobile_number` (`normalize_mobile`, digits with optional leading `+`). |
+| Database Constraints & Migration | [models.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/models.py), [database.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/database.py), [010_user_security_password_management.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/alembic/versions/010_user_security_password_management.py) | Unique `email`, case-insensitive functional unique index `uq_users_email_normalized` (`LOWER(TRIM(email))`) on SQLite, unique nullable `mobile_number` (`uq_users_mobile_number`), MySQL compatibility check, and `password_reset_tokens` table. |
+| Auth & Admin APIs | [auth/router.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/auth/router.py), [admin.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/routers/admin.py) | Pre-commit case-insensitive lookup AND `IntegrityError` rollback handling returning `HTTP 409 Conflict` (`X-Error-Code: EMAIL_ALREADY_EXISTS` / `MOBILE_ALREADY_EXISTS`) for simultaneous concurrent registrations, profile email updates, and Admin user provisioning. Public `/api/auth/register` strictly assigns `CITIZEN`. |
+| Local Admin CLI | [manage_accounts.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/scripts/manage_accounts.py) | Normalizes emails, rejects duplicates, catches `IntegrityError`, and enforces `_validate_strong_password`. |
+| Frontend Forms | [Register.jsx](file:///Users/darshansrinivas/Desktop/Main/janadrishti/frontend/src/pages/Register.jsx), [CitizenProfile.jsx](file:///Users/darshansrinivas/Desktop/Main/janadrishti/frontend/src/pages/CitizenProfile.jsx), [AdminDashboard.jsx](file:///Users/darshansrinivas/Desktop/Main/janadrishti/frontend/src/pages/AdminDashboard.jsx) | Client email format validation, email trimming/lowercasing, optional mobile field, and localized duplicate error display across all 25 packs. |
+
+## 2. Password Hashing, Session Security & Recovery Architecture
+
+- **No 72-Byte Truncation (`get_password_hash` / `verify_password`):** Uses `$jdb2$` pre-hash (`SHA-256` base64 digest + `bcrypt`) so passphrases up to `256` characters verify cleanly on every byte while retaining full verification compatibility for legacy `$2b$` user hashes.
+- **Policy Enforcement:** Rejects exposed demo/common passwords (`COMPROMISED_PASSWORDS`), enforces email non-overlap and character diversity, requires `new_password != current_password`, and recommends `15+` character passphrases via [PasswordStrengthChecklist.jsx](file:///Users/darshansrinivas/Desktop/Main/janadrishti/frontend/src/components/PasswordStrengthChecklist.jsx).
+- **Rate Limiting & Session Invalidation:** `POST /api/auth/change-password` is rate-limited (`5` failed attempts / `300s`), derives identity strictly from JWT `current_user` (`extra="forbid"`), revokes the current token's `jti` (`RevokedToken`), updates `User.token_valid_after_ts` to invalidate sessions across all other devices, clears `must_change_password`, expires unused reset tokens, and audits `PASSWORD_CHANGED` without logging secret values.
+- **Admin Password Reset:** `POST /api/admin/users/{user_id}/reset-password` requires administrator password re-authentication (`401` on mismatch), immediately revokes all active target tokens, and supports assigning either a high-entropy single-login temporary credential (`must_change_password=True`) or a single-use 15-minute hashed reset token (`PasswordResetToken`).
+- **Forgot Password Delivery Honesty:** `GET /api/auth/password-reset-status` and `POST /api/auth/forgot-password` check [config.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/config.py) `is_email_delivery_configured()`. Because outbound SMTP (`SMTP_HOST`, `SMTP_FROM`) is unconfigured in the local environment, the endpoint returns non-enumerating status (`email_delivery_configured: false`) without generating fake OTPs or hardcoding reset codes. Real SMTP dispatch (`smtplib`) activates automatically in [email_service.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/auth/email_service.py) when SMTP environment variables are configured.
+
+## 3. Additional Fixes Verified
+
+- **Sidebar Logout Alignment (`PortalSidebarLayout.jsx`):** Changed desktop `<aside>` from `md:static` to `md:sticky md:top-0 md:h-screen` and aligned the Logout button start/center consistently across short and tall portal views.
+- **Citizen Assistant Multilingual Detection (`assistant_service.py`):** Fixed `process_chat` so queries in non-English / non-Kannada supported languages (e.g., Hindi, Tamil, Telugu, Urdu) reply in the detected query language when `ai_language` is `auto`.
+- **Translation Disclaimer Removal (`AdminTranslationsPanel.jsx`):** Removed the top amber translation disclaimer banner per user instruction.

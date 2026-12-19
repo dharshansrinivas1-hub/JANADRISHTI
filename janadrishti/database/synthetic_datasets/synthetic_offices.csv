@@ -1,0 +1,4 @@
+office_code,office_name,department_name,district,jurisdiction,office_type,is_active
+KA-DWD-URB-REV,Tahsildar Office Hubballi-Dharwad Urban,Revenue Department,Dharwad,Hubballi-Dharwad Taluk,Taluk Office,true
+KA-TUM-MUNI-01,Tumakuru City Corporation Citizen Kendra,Municipal Administration / BBMP,Tumakuru,Tumakuru City,Municipal Office,true
+KA-UDU-REV-01,Tahsildar Office Udupi,Revenue Department,Udupi,Udupi Taluk,Taluk Office,true

@@ -1,0 +1,24 @@
+[
+  {
+    "workflow_code": "WF-REV-INCOME-SYNTH-V1",
+    "service_code": "REV_INCOME_CERT",
+    "service_name": "Income Certificate",
+    "workflow_version": "1.0",
+    "effective_date": "2026-01-01",
+    "mandatory_stages": ["RECEIVED", "VA_VERIFICATION", "TAHSILDAR_APPROVAL"],
+    "optional_stages": ["FIELD_INQUIRY"],
+    "permitted_transitions": {
+      "RECEIVED": ["VA_VERIFICATION"],
+      "VA_VERIFICATION": ["FIELD_INQUIRY", "TAHSILDAR_APPROVAL"],
+      "FIELD_INQUIRY": ["TAHSILDAR_APPROVAL"],
+      "TAHSILDAR_APPROVAL": []
+    },
+    "expected_durations": {
+      "RECEIVED": 1,
+      "VA_VERIFICATION": 3,
+      "FIELD_INQUIRY": 2,
+      "TAHSILDAR_APPROVAL": 1
+    },
+    "authorized_exceptions": ["AUTH_EX_RESUBMIT"]
+  }
+]

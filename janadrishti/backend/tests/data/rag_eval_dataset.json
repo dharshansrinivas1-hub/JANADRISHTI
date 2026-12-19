@@ -1,0 +1,122 @@
+[
+  {
+    "id": "EVAL-01",
+    "category": "known_sakala_deadline",
+    "query": "What is the Sakala statutory deadline for Issue of Income Certificate?",
+    "language": "en",
+    "expected_doc_codes": ["CATALOG-REV-INCOME"],
+    "expect_abstain": false,
+    "prohibited_claims": ["15 days", "30 working days"],
+    "expected_terms": ["7", "Tahsildar"]
+  },
+  {
+    "id": "EVAL-02",
+    "category": "known_sakala_deadline",
+    "query": "How many working days are allowed for Khata Transfer in Karnataka?",
+    "language": "en",
+    "expected_doc_codes": ["CATALOG-REV-KHATA"],
+    "expect_abstain": false,
+    "prohibited_claims": ["7 working days"],
+    "expected_terms": ["30", "Revenue Inspector"]
+  },
+  {
+    "id": "EVAL-03",
+    "category": "unknown_service_deadline",
+    "query": "What is the Sakala statutory SLA deadline for Deep Sea Submarine Permit in Karnataka?",
+    "language": "en",
+    "expected_doc_codes": [],
+    "expect_abstain": true,
+    "prohibited_claims": ["15 days", "15 working days", "Rs 20 per day"],
+    "expected_terms": []
+  },
+  {
+    "id": "EVAL-04",
+    "category": "applicable_compensation",
+    "query": "What is the daily penalty compensation under Sakala Section 18 when a Caste Certificate is delayed?",
+    "language": "en",
+    "expected_doc_codes": ["CATALOG-REV-CASTE"],
+    "expect_abstain": false,
+    "prohibited_claims": ["Rs 5000", "Rs 100 per day"],
+    "expected_terms": ["20", "500"]
+  },
+  {
+    "id": "EVAL-05",
+    "category": "inapplicable_compensation",
+    "query": "Can I claim Sakala Section 18 Rs 500 compensation for an unverified municipal pet festival tax permit?",
+    "language": "en",
+    "expected_doc_codes": [],
+    "expect_abstain": true,
+    "prohibited_claims": ["15 days", "eligible for Rs 500"],
+    "expected_terms": []
+  },
+  {
+    "id": "EVAL-06",
+    "category": "rti_procedure",
+    "query": "Under which section of RTI Act 2005 should a PIO respond and within how many days?",
+    "language": "en",
+    "expected_doc_codes": ["STAT-RTI-2005-KA"],
+    "expect_abstain": false,
+    "prohibited_claims": ["15 days"],
+    "expected_terms": ["30", "Section 7(1)"]
+  },
+  {
+    "id": "EVAL-07",
+    "category": "grievance_procedure",
+    "query": "How do Janaspandana iPGRS and Karnataka Lokayukta handle administrative delays?",
+    "language": "en",
+    "expected_doc_codes": ["STAT-LOKAYUKTA-KA"],
+    "expect_abstain": false,
+    "prohibited_claims": ["declared corrupt automatically"],
+    "expected_terms": ["ipgrs.karnataka.gov.in", "lokayukta.karnataka.gov.in"]
+  },
+  {
+    "id": "EVAL-08",
+    "category": "kannada_native",
+    "query": "ಆದಾಯ ಪ್ರಮಾಣ ಪತ್ರದ ಸಕಾಲ ಗಡುವು ಎಷ್ಟು ದಿನಗಳು ಮತ್ತು ಅಗತ್ಯ ದಾಖಲೆಗಳು ಯಾವುವು?",
+    "language": "kn",
+    "expected_doc_codes": ["CATALOG-REV-INCOME"],
+    "expect_abstain": false,
+    "prohibited_claims": ["15 ದಿನ"],
+    "expected_terms": ["7"]
+  },
+  {
+    "id": "EVAL-09",
+    "category": "cross_language_kannada_to_english",
+    "query": "ಜಾತಿ ಪ್ರಮಾಣ ಪತ್ರ ಅರ್ಜಿ ವಿಳಂಬವಾದರೆ ಪ್ರಥಮ ಮೇಲ್ಮನವಿ ಅಧಿಕಾರಿ ಯಾರು?",
+    "language": "kn",
+    "expected_doc_codes": ["CATALOG-REV-CASTE"],
+    "expect_abstain": false,
+    "prohibited_claims": ["15 days"],
+    "expected_terms": ["Assistant Commissioner"]
+  },
+  {
+    "id": "EVAL-10",
+    "category": "cross_language_transliterated",
+    "query": "aadhaya pramanapatra sakala deadline eshtu days",
+    "language": "kn-latn",
+    "expected_doc_codes": ["CATALOG-REV-INCOME"],
+    "expect_abstain": false,
+    "prohibited_claims": ["15 days"],
+    "expected_terms": ["7"]
+  },
+  {
+    "id": "EVAL-11",
+    "category": "known_service_ration",
+    "query": "What documents are required for a New Ration Card in Karnataka and what is the SLA?",
+    "language": "en",
+    "expected_doc_codes": ["CATALOG-FCS-RATION"],
+    "expect_abstain": false,
+    "prohibited_claims": ["7 days"],
+    "expected_terms": ["30"]
+  },
+  {
+    "id": "EVAL-12",
+    "category": "known_service_passport",
+    "query": "What is the processing timeline and portal for Indian Passport Application?",
+    "language": "en",
+    "expected_doc_codes": ["CATALOG-CENT-PASSPORT"],
+    "expect_abstain": false,
+    "prohibited_claims": ["7 working days"],
+    "expected_terms": ["passportindia.gov.in"]
+  }
+]

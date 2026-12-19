@@ -1,0 +1,24 @@
+{
+  "version": "v1.0.0-academic",
+  "created_at": "2026-12-09T12:20:52.912009+00:00",
+  "archive": "janadrishti_v1.0.0-academic_20261209T122051Z.zip",
+  "size_bytes": 13773906,
+  "sha256": "5fd8e5b5f9034d029886010f77c20acf718d33ffba94cc1c54d51934fa794514",
+  "python_version": "3.13.5",
+  "alembic_head": "008_phase9_privacy_security",
+  "key_dependencies": {
+    "fastapi": "0.139.0",
+    "sqlalchemy": "2.0.51",
+    "alembic": "1.20.1",
+    "PyJWT": "2.15.1",
+    "pydantic": "2.13.4",
+    "google-genai": "3.8.0",
+    "scikit-learn": "1.9.1",
+    "fpdf2": "2.9.0",
+    "python-docx": "1.2.0"
+  },
+  "included_file_count": 379,
+  "excluded_file_count": 15504,
+  "secret_scan_hits": [],
+  "clean_release": true
+}

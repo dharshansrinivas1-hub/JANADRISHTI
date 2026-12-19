@@ -1,0 +1,516 @@
+{
+  "is_synthetic_benchmark": true,
+  "provenance_warning": "All accuracy, Macro F1, silhouette, and anomaly metrics below were measured strictly on synthetic evaluation corpora and synthetic office-service datasets, NOT on real Karnataka government records.",
+  "synthetic_bundle_stats": {
+    "source_classification": "SYNTHETIC_DEMONSTRATION",
+    "seed": 20261209,
+    "offices_created_or_verified": 12,
+    "transactions_created": 2001,
+    "grievances_created": 202,
+    "rti_records_created": 123
+  },
+  "complaint_classification": {
+    "model_code": "complaint_clf_tfidf_calibrated_linear_svc_v6_1_0_878f2c",
+    "model_version": "v6.1.0",
+    "artifact_sha256": "562168e179ad424e1b868cd00022763192078d04fa2032b60d4b80960b10933c",
+    "selected_algorithm": "TFIDF_CALIBRATED_LINEAR_SVC",
+    "split_sizes": {
+      "train": 878,
+      "validation": 281,
+      "test": 281
+    },
+    "validation_benchmark": {
+      "TFIDF_LOGISTIC_REGRESSION": {
+        "accuracy": 0.7082,
+        "macro_f1": 0.6955,
+        "weighted_f1": 0.7118,
+        "train_seconds": 0.1693,
+        "val_infer_ms_per_doc": 0.0771
+      },
+      "TFIDF_CALIBRATED_LINEAR_SVC": {
+        "accuracy": 0.7616,
+        "macro_f1": 0.7191,
+        "weighted_f1": 0.7467,
+        "train_seconds": 0.5308,
+        "val_infer_ms_per_doc": 0.0843
+      },
+      "TFIDF_MULTINOMIAL_NB": {
+        "accuracy": 0.6121,
+        "macro_f1": 0.5643,
+        "weighted_f1": 0.5742,
+        "train_seconds": 0.0668,
+        "val_infer_ms_per_doc": 0.0772
+      },
+      "SEMANTIC_EMBEDDING_LOGISTIC_REGRESSION": {
+        "accuracy": 0.6335,
+        "macro_f1": 0.5766,
+        "weighted_f1": 0.58,
+        "train_seconds": 0.0084,
+        "val_infer_ms_per_doc": 0.0004,
+        "embedding_model": "local-multilingual-hash-256"
+      }
+    },
+    "test_metrics": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "SERVICE_DELAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 22
+        },
+        "REPEATED_OFFICE_VISITS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 18
+        },
+        "APPLICATION_STATUS_UNAVAILABLE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 17
+        },
+        "UNEXPLAINED_REJECTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "DOCUMENT_VERIFICATION_ISSUE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "TECHNICAL_PORTAL_ISSUE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 30
+        },
+        "PROCEDURAL_COMPLEXITY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 30
+        },
+        "COMMUNICATION_GAP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 30
+        },
+        "SERVICE_ACCESSIBILITY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 17
+        },
+        "MANUAL_PROCESS_DEPENDENCY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 30
+        },
+        "PAYMENT_OR_FEE_ISSUE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 30
+        },
+        "OTHER_ADMINISTRATIVE_ISSUE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 17
+        }
+      },
+      "inference_ms_per_record": 0.0964
+    },
+    "per_language_test_metrics": {
+      "en": {
+        "count": 266,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "kn": {
+        "count": 15,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "SERVICE_DELAY",
+        "REPEATED_OFFICE_VISITS",
+        "APPLICATION_STATUS_UNAVAILABLE",
+        "UNEXPLAINED_REJECTION",
+        "DOCUMENT_VERIFICATION_ISSUE",
+        "TECHNICAL_PORTAL_ISSUE",
+        "PROCEDURAL_COMPLEXITY",
+        "COMMUNICATION_GAP",
+        "SERVICE_ACCESSIBILITY",
+        "MANUAL_PROCESS_DEPENDENCY",
+        "PAYMENT_OR_FEE_ISSUE",
+        "OTHER_ADMINISTRATIVE_ISSUE"
+      ],
+      "matrix": [
+        [
+          22,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ]
+      ]
+    }
+  },
+  "rti_classification": {
+    "model_code": "rti_nlp_tfidf_logistic_regression_v6_1_0_f19b78",
+    "model_version": "v6.1.0",
+    "selected_algorithm": "TFIDF_LOGISTIC_REGRESSION",
+    "split_sizes": {
+      "train": 228,
+      "validation": 96,
+      "test": 96
+    },
+    "test_metrics": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "FILE_STATUS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "PROCESSING_DELAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        },
+        "ADMIN_REASONS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "FILE_MOVEMENT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "PROCEDURE_INFO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "ADMIN_TRANSPARENCY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        },
+        "GENERAL_INFO": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        }
+      }
+    },
+    "baseline_comparison_vs_phase5_rules": {
+      "ml_transparency_binary_accuracy": 1.0,
+      "ml_transparency_binary_f1": 1.0,
+      "rule_based_phase5_accuracy": 0.8438,
+      "rule_based_phase5_f1": 0.902,
+      "accuracy_gain": 0.1562
+    }
+  },
+  "semantic_clustering": {
+    "records_evaluated": 202,
+    "kmeans_comparison": {
+      "n_clusters": 6,
+      "silhouette_cosine": 0.8057,
+      "davies_bouldin_index": 0.6405,
+      "noise_count": 0
+    },
+    "dbscan_comparison": {
+      "eps_cosine": 0.18,
+      "min_samples": 3,
+      "n_clusters": 5,
+      "noise_count": 0,
+      "silhouette_cosine": 0.8022,
+      "davies_bouldin_index": 0.6873
+    },
+    "agglomerative_comparison": {
+      "n_clusters": 6,
+      "linkage": "average",
+      "silhouette_cosine": 0.8057,
+      "davies_bouldin_index": 0.6405,
+      "noise_count": 0
+    },
+    "pca_explained_variance_ratio": [
+      0.3264,
+      0.2557
+    ]
+  },
+  "emerging_patterns": {
+    "analysis_mode": "2_PERIOD_COMPARISON_DELTA",
+    "periods_available": [
+      "2026-Q3",
+      "2026-Q4"
+    ],
+    "top_themes": [
+      {
+        "category": "SERVICE_DELAY",
+        "previous_period": "2026-Q3",
+        "current_period": "2026-Q4",
+        "previous_count": 0,
+        "current_count": 6,
+        "normalized_per_1k_tx_prev": 0.0,
+        "normalized_per_1k_tx_curr": 5.71,
+        "growth_delta_pct": 1141.77,
+        "is_emerging_spike": true,
+        "comparison_basis": "2_PERIOD_COMPARISON_DELTA"
+      },
+      {
+        "category": "COMMUNICATION_GAP",
+        "previous_period": "2026-Q3",
+        "current_period": "2026-Q4",
+        "previous_count": 95,
+        "current_count": 101,
+        "normalized_per_1k_tx_prev": 100.0,
+        "normalized_per_1k_tx_curr": 96.1,
+        "growth_delta_pct": -3.9,
+        "is_emerging_spike": false,
+        "comparison_basis": "2_PERIOD_COMPARISON_DELTA"
+      }
+    ]
+  },
+  "anomaly_detection": {
+    "summary": {
+      "status": "COMPLETED",
+      "valid_records": 1995,
+      "excluded_invalid_records": 6,
+      "skipped_small_service_groups": 0,
+      "cohorts_evaluated": 43,
+      "anomalies_detected": 4,
+      "method_breakdown": {
+        "ISOLATION_FOREST": 4
+      },
+      "mad_zero_safe_groups": 2
+    },
+    "anomalies_count": 4,
+    "top_anomalies": [
+      {
+        "office_name": "Demo Taluk Office Bengaluru North (Synthetic)",
+        "service_name": "Income Certificate",
+        "detection_method": "ISOLATION_FOREST",
+        "observed_days": 5.0,
+        "baseline_days": 4.0,
+        "anomaly_score": 0.5986,
+        "sample_size": 95
+      },
+      {
+        "office_name": "Demo Low-Volume Hill Office Kodagu (Synthetic)",
+        "service_name": "Khata Transfer",
+        "detection_method": "ISOLATION_FOREST",
+        "observed_days": 18.0,
+        "baseline_days": 21.0,
+        "anomaly_score": 0.5728,
+        "sample_size": 15
+      },
+      {
+        "office_name": "Demo Sub-Registrar Office Shivamogga (Synthetic)",
+        "service_name": "Income Certificate",
+        "detection_method": "ISOLATION_FOREST",
+        "observed_days": 4.0,
+        "baseline_days": 4.0,
+        "anomaly_score": 0.5325,
+        "sample_size": 119
+      },
+      {
+        "office_name": "Demo Low-Volume Hill Office Kodagu (Synthetic)",
+        "service_name": "Khata Transfer",
+        "detection_method": "ISOLATION_FOREST",
+        "observed_days": 21.0,
+        "baseline_days": 23.0,
+        "anomaly_score": 0.5007,
+        "sample_size": 15
+      }
+    ]
+  }
+}

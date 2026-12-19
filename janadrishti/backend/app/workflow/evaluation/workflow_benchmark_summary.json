@@ -1,0 +1,124 @@
+{
+  "is_synthetic_benchmark": true,
+  "provenance_warning": "All workflow accuracy, conformance PRF, bottleneck, and duration checks below evaluate synthetic multi-scenario logs, NOT live Karnataka eOffice/Seva Sindhu telemetry.",
+  "dataset_scale": {
+    "offices": 12,
+    "workflow_definitions": 6,
+    "synthetic_files_generated": 556,
+    "raw_events_generated": 2766,
+    "events_valid": 2758,
+    "events_excluded_invalid_or_duplicate": 8,
+    "excluded_reasons": {
+      "DUPLICATE_EVENT_UID": 4,
+      "NEGATIVE_DURATION_EXIT_BEFORE_ENTRY": 4
+    }
+  },
+  "known_answer_metrics": {
+    "mandatory_stage_omission": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "reordered_stage_detection": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "approved_exception_recognition": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "pending_open_stage_detection": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "incomplete_event_log_classification": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "rework_identification": {
+      "tp": 22,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.8462,
+      "recall": 1.0,
+      "f1": 0.9167
+    },
+    "valid_parallel_conformant_rate": 1.0,
+    "valid_optional_omitted_conformant_rate": 0.9896,
+    "historical_v1_version_match_rate": 1.0,
+    "duration_calculation_mae_days": 0.0
+  },
+  "discovered_intelligence": {
+    "unique_process_variants": 18,
+    "stage_bottlenecks_detected": 2,
+    "top_stage_bottlenecks": [
+      {
+        "bottleneck_scope": "SERVICE_WIDE_RECURRING_BOTTLENECK",
+        "service_name": "Khata Transfer",
+        "stage_id": "RI_INSPECTION",
+        "stage_name": "Ri Inspection",
+        "department": "Revenue Department",
+        "sample_size": 197,
+        "median_dwell_days": 6.35,
+        "p90_dwell_days": 23.33,
+        "iqr_days": 11.96,
+        "expected_days": 6.0,
+        "pending_count": 12,
+        "rework_count": 8,
+        "rework_rate_pct": 4.06,
+        "avg_duration_share_pct": 52.7,
+        "recurring_periods": [
+          "2026-Q3",
+          "2026-Q4"
+        ],
+        "evidence_quality": "High",
+        "recommended_action": "Review resource allocation, automated deadline alerts, and digital verification rules for RI_INSPECTION in Khata Transfer."
+      },
+      {
+        "bottleneck_scope": "PERSISTENT_STAGE_BOTTLENECK",
+        "service_name": "Income Certificate",
+        "stage_id": "VA_VERIFY",
+        "stage_name": "Va Verify",
+        "department": "Revenue Department",
+        "sample_size": 96,
+        "median_dwell_days": 2.79,
+        "p90_dwell_days": 12.8,
+        "iqr_days": 0.71,
+        "expected_days": 3.0,
+        "pending_count": 0,
+        "rework_count": 0,
+        "rework_rate_pct": 0.0,
+        "avg_duration_share_pct": 57.58,
+        "recurring_periods": [
+          "2026-Q4"
+        ],
+        "evidence_quality": "High",
+        "recommended_action": "Review resource allocation, automated deadline alerts, and digital verification rules for VA_VERIFY in Income Certificate."
+      }
+    ],
+    "office_bottlenecks_detected": 4,
+    "fifo_queues_analyzed": 181,
+    "fifo_potential_deviations": 50,
+    "zero_duration_digital_steps_handled": 76,
+    "recommendations_generated": 4
+  }
+}

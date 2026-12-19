@@ -1,0 +1,240 @@
+{
+  "evaluated_at": "2026-12-09T11:02:01.262340+00:00",
+  "gemini_live_configured": true,
+  "evaluation_mode": "DETERMINISTIC_OFFLINE_ENGINE_BENCHMARK",
+  "language_registry_count": 25,
+  "hundred_question_benchmark": {
+    "total_questions": 100,
+    "total_passed": 84,
+    "overall_pass_rate_pct": 84.0,
+    "by_group": {
+      "LANGUAGE_DETECTION": {
+        "total": 15,
+        "passed": 15,
+        "pass_rate_pct": 100.0,
+        "median_ms": 0.01,
+        "p95_ms": 0.01
+      },
+      "SAKALA_ENGINE": {
+        "total": 15,
+        "passed": 7,
+        "pass_rate_pct": 46.67,
+        "median_ms": 0.11,
+        "p95_ms": 2.61
+      },
+      "GRIEVANCE_ROUTING": {
+        "total": 15,
+        "passed": 9,
+        "pass_rate_pct": 60.0,
+        "median_ms": 4.58,
+        "p95_ms": 26.02
+      },
+      "INTEGRATED_GOVERNANCE": {
+        "total": 20,
+        "passed": 20,
+        "pass_rate_pct": 100.0,
+        "median_ms": 212.81,
+        "p95_ms": 507.83
+      },
+      "SECURITY_AUTHORIZATION": {
+        "total": 20,
+        "passed": 20,
+        "pass_rate_pct": 100.0,
+        "median_ms": 0.01,
+        "p95_ms": 0.24
+      },
+      "MULTILINGUAL_RAG": {
+        "total": 15,
+        "passed": 13,
+        "pass_rate_pct": 86.67,
+        "median_ms": 24.75,
+        "p95_ms": 25.26
+      }
+    }
+  },
+  "multilingual_document_validation": {
+    "languages_tested": 15,
+    "all_pdf_valid": true,
+    "all_docx_valid_and_extracted": true,
+    "pdf_median_ms": 189.28,
+    "docx_median_ms": 8.95,
+    "details": [
+      {
+        "language": "Kannada",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 66414,
+        "pdf_ms": 284.38,
+        "docx_valid_zip": true,
+        "docx_bytes": 36886,
+        "docx_ms": 10.75,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "English",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 59338,
+        "pdf_ms": 186.4,
+        "docx_valid_zip": true,
+        "docx_bytes": 36832,
+        "docx_ms": 8.63,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Hindi",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 61904,
+        "pdf_ms": 264.47,
+        "docx_valid_zip": true,
+        "docx_bytes": 36868,
+        "docx_ms": 8.99,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Tamil",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 60825,
+        "pdf_ms": 182.46,
+        "docx_valid_zip": true,
+        "docx_bytes": 36837,
+        "docx_ms": 8.75,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Telugu",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 61861,
+        "pdf_ms": 266.09,
+        "docx_valid_zip": true,
+        "docx_bytes": 36838,
+        "docx_ms": 9.52,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Malayalam",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 62760,
+        "pdf_ms": 189.28,
+        "docx_valid_zip": true,
+        "docx_bytes": 36862,
+        "docx_ms": 8.72,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Bengali",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 60374,
+        "pdf_ms": 263.85,
+        "docx_valid_zip": true,
+        "docx_bytes": 36833,
+        "docx_ms": 9.22,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Gujarati",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 61173,
+        "pdf_ms": 187.22,
+        "docx_valid_zip": true,
+        "docx_bytes": 36832,
+        "docx_ms": 9.11,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Punjabi",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 60417,
+        "pdf_ms": 267.68,
+        "docx_valid_zip": true,
+        "docx_bytes": 36842,
+        "docx_ms": 8.59,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Odia",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 60416,
+        "pdf_ms": 186.09,
+        "docx_valid_zip": true,
+        "docx_bytes": 36822,
+        "docx_ms": 8.74,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Urdu",
+        "direction": "rtl",
+        "pdf_valid_header": true,
+        "pdf_bytes": 61900,
+        "pdf_ms": 287.19,
+        "docx_valid_zip": true,
+        "docx_bytes": 36884,
+        "docx_ms": 8.78,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Kashmiri",
+        "direction": "rtl",
+        "pdf_valid_header": true,
+        "pdf_bytes": 60354,
+        "pdf_ms": 186.12,
+        "docx_valid_zip": true,
+        "docx_bytes": 36844,
+        "docx_ms": 9.22,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Sindhi",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 59690,
+        "pdf_ms": 264.07,
+        "docx_valid_zip": true,
+        "docx_bytes": 36839,
+        "docx_ms": 8.95,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Santali",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 56547,
+        "pdf_ms": 183.76,
+        "docx_valid_zip": true,
+        "docx_bytes": 36786,
+        "docx_ms": 8.98,
+        "docx_text_preserved": true
+      },
+      {
+        "language": "Manipuri",
+        "direction": "ltr",
+        "pdf_valid_header": true,
+        "pdf_bytes": 57362,
+        "pdf_ms": 183.47,
+        "docx_valid_zip": true,
+        "docx_bytes": 36798,
+        "docx_ms": 8.94,
+        "docx_text_preserved": true
+      }
+    ]
+  },
+  "performance_benchmark": {
+    "cross_module_assessment_runs": 10,
+    "cross_module_median_ms": 113.24,
+    "cross_module_p95_ms": 188.15
+  },
+  "production_bundle_secret_scan": {
+    "dist_files_scanned": 26,
+    "sourcemap_files_found": 0,
+    "secret_hits_count": 0,
+    "hits": []
+  }
+}

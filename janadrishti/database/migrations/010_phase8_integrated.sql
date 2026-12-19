@@ -1,0 +1,93 @@
+-- Phase 8 Integrated GenAI Governance Intelligence & Interventions (MySQL utf8mb4 compatible)
+
+CREATE TABLE IF NOT EXISTS governance_assessments (
+    assessment_id INT AUTO_INCREMENT PRIMARY KEY,
+    assessment_uuid VARCHAR(64) NOT NULL UNIQUE,
+    input_signature VARCHAR(64) NOT NULL,
+    office_code VARCHAR(50) DEFAULT NULL,
+    office_name VARCHAR(150) NOT NULL,
+    service_name VARCHAR(150) NOT NULL,
+    department VARCHAR(150) NOT NULL,
+    period_label VARCHAR(40) NOT NULL,
+    source_classification VARCHAR(60) NOT NULL DEFAULT 'SYNTHETIC_DEMONSTRATION',
+    workflow_version VARCHAR(40) DEFAULT NULL,
+    authorization_tier VARCHAR(40) NOT NULL DEFAULT 'OVERSIGHT_STANDARD',
+    available_modules_json TEXT,
+    missing_modules_json TEXT,
+    evidence_coverage_pct DOUBLE DEFAULT 0.0,
+    compatibility_status VARCHAR(40) DEFAULT 'COMPATIBLE',
+    findings_json TEXT,
+    correlations_json TEXT,
+    prioritized_score DOUBLE DEFAULT 0.0,
+    data_quality_warnings_json TEXT,
+    computed_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_ga_sig (input_signature),
+    INDEX idx_ga_period (period_label),
+    INDEX idx_ga_src (source_classification)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS governance_evidence_snapshots (
+    evidence_id INT AUTO_INCREMENT PRIMARY KEY,
+    evidence_uid VARCHAR(64) NOT NULL UNIQUE,
+    assessment_id INT DEFAULT NULL,
+    originating_module VARCHAR(30) NOT NULL,
+    metric_type VARCHAR(80) NOT NULL,
+    office_code VARCHAR(50) DEFAULT NULL,
+    service_name VARCHAR(150) NOT NULL,
+    period_label VARCHAR(40) NOT NULL,
+    value_float DOUBLE DEFAULT NULL,
+    value_text VARCHAR(200) DEFAULT NULL,
+    unit VARCHAR(40) DEFAULT 'ratio',
+    sample_size INT DEFAULT 0,
+    evidence_coverage_pct DOUBLE DEFAULT 100.0,
+    dataset_version VARCHAR(60) DEFAULT 'v1.0',
+    source_classification VARCHAR(60) NOT NULL DEFAULT 'SYNTHETIC_DEMONSTRATION',
+    calculation_method VARCHAR(120) NOT NULL,
+    model_version VARCHAR(60) DEFAULT NULL,
+    workflow_version VARCHAR(40) DEFAULT NULL,
+    source_reference VARCHAR(255) DEFAULT NULL,
+    data_limitations TEXT,
+    authorization_scope VARCHAR(60) NOT NULL DEFAULT 'OVERSIGHT_STANDARD',
+    calculated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_ges_mod (originating_module),
+    FOREIGN KEY (assessment_id) REFERENCES governance_assessments(assessment_id) ON DELETE CASCADE
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS governance_interventions (
+    intervention_id INT AUTO_INCREMENT PRIMARY KEY,
+    intervention_code VARCHAR(64) NOT NULL UNIQUE,
+    recommendation_ref VARCHAR(100) DEFAULT NULL,
+    associated_findings TEXT NOT NULL,
+    proposed_intervention TEXT NOT NULL,
+    affected_office VARCHAR(150) NOT NULL,
+    affected_service VARCHAR(150) NOT NULL,
+    review_status VARCHAR(40) DEFAULT 'PROPOSED',
+    responsible_role VARCHAR(120) NOT NULL,
+    target_review_date VARCHAR(20) DEFAULT NULL,
+    baseline_period VARCHAR(40) DEFAULT NULL,
+    baseline_metrics_json TEXT,
+    followup_period VARCHAR(40) DEFAULT NULL,
+    followup_metrics_json TEXT,
+    review_notes TEXT DEFAULT NULL,
+    source_classification VARCHAR(60) DEFAULT 'SYNTHETIC_DEMONSTRATION',
+    created_by INT DEFAULT NULL,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_gi_status (review_status),
+    FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS governance_reports (
+    report_id INT AUTO_INCREMENT PRIMARY KEY,
+    report_uuid VARCHAR(64) NOT NULL UNIQUE,
+    report_type VARCHAR(80) NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    period_label VARCHAR(40) NOT NULL,
+    filters_json TEXT,
+    source_classification VARCHAR(60) NOT NULL,
+    file_format VARCHAR(20) NOT NULL,
+    authorization_scope VARCHAR(60) NOT NULL,
+    generated_by INT DEFAULT NULL,
+    generated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (generated_by) REFERENCES users(id) ON DELETE SET NULL
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;

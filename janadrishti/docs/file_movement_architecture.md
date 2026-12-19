@@ -1,0 +1,15 @@
+# Module C File-Movement & Official-Step Architecture — JANADRISHTI
+
+## 1. Purpose & Audit Remediation
+Phase 7 replaces static demonstration labels (`FileAnalyticsRecord` seeded constants) with a deterministic workflow-intelligence engine (`backend/app/workflow/`) driven strictly by raw `WorkflowEvent` logs evaluated against historical versioned `WorkflowDefinition` specifications. Legacy `FileAnalyticsRecord` records are retained strictly as fallback historical fixtures when zero raw `WorkflowEvent` records exist in the requested scope, and are explicitly labelled `legacy_historical_demonstration_fixture`.
+
+## 2. Core Components
+- [reconstruction.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/workflow/reconstruction.py): `Asia/Kolkata` timestamp parsing, duplicate/invalid-event exclusion, historical workflow version selection (`select_applicable_workflow`), file journey reconstruction (`reconstruct_file_journey`), dwell/wait/active/hold breakdown, conformance checking, and comparable FIFO queue analysis (`analyze_fifo_queues`).
+- [analytics_engine.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/workflow/analytics_engine.py): `COMPLETED` vs `PENDING_CENSORED` stage baselines, directly-follows process discovery (`discover_process_graph`), multi-factor bottleneck & outlier screening (`detect_stage_bottlenecks_and_anomalies`), multi-dimensional heatmaps (`build_workflow_heatmaps`), discretionary & pseudonymous desk aggregation (`analyze_discretionary_and_desks`), structured recommendations (`generate_workflow_recommendations`), and SHA-256 idempotent execution (`run_workflow_intelligence_pipeline`).
+- [synthetic_workflow.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/workflow/synthetic_workflow.py): Fixed-seed (`20261209`) 20-scenario generator producing 6 multi-version workflows, 556 files, and 2,766 raw events across 12 fictional offices cleanly separated from ground truth.
+- [workflow.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/routers/workflow.py): Role-restricted API endpoints (`/api/workflow/*`).
+- [OversightWorkflowPanels.jsx](file:///Users/darshansrinivas/Desktop/Main/janadrishti/frontend/src/components/OversightWorkflowPanels.jsx): Dynamic process graph, stage dwell chart, expected vs observed journey explorer, multi-dimensional heatmaps, FIFO queues, and structured recommendations.
+
+## 3. Integration Boundaries
+- **Module B Preservation:** Aggregate stage durations & rework shares surface under `TransparencyDiagnostic` (`workflow_insights`) without modifying or inflating the deterministic 5-indicator Transparency Index (`30% / 25% / 15% / 15% / 15%`).
+- **Governance Analytics Assistant:** Live Module C branch in [admin_assistant.py](file:///Users/darshansrinivas/Desktop/Main/janadrishti/backend/app/routers/admin_assistant.py#L229-L365) inspects reconstructed journeys, FIFO deviations, rework, open pending queues, and bottlenecks for `file_analytics_authorized` officers with zero SQL or internal symbol disclosure.

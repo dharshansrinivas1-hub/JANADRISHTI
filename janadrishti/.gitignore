@@ -1,0 +1,41 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Databases & Backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sql.bak
+*.dump
+*.zip
+*.tar.gz
+
+# Runtime Logs & PIDs
+logs/
+*.log
+.pids/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Frontend & Build
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

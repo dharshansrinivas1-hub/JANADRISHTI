@@ -1,0 +1,3367 @@
+{
+  "dataset_version": "synthetic_ml_rti_v1.0",
+  "seed": 20261209,
+  "source_classification": "SYNTHETIC_DEMONSTRATION",
+  "records": [
+    {
+      "synthetic_id": "SYN-ML-RTI-0000",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Income Certificate application at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0001",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Building Plan Sanction?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0002",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0003",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Khata Transfer ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0004",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0005",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Water Connection application at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0006",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Caste Certificate?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0007",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0008",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Income Certificate ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0009",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0010",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Encumbrance Certificate application at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0011",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Khata Transfer?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0012",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0013",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Water Connection ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0014",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0015",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Ration Card application at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0016",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Income Certificate?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0017",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0018",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Encumbrance Certificate ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0019",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0020",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Driving License application at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0021",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Water Connection?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0022",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0023",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Ration Card ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0024",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0025",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Building Plan Sanction application at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0026",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Encumbrance Certificate?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0027",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0028",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Driving License ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0029",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0030",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Caste Certificate application at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0031",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Ration Card?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0032",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0033",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Building Plan Sanction ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0034",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0035",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Khata Transfer application at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0036",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Driving License?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0037",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0038",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Caste Certificate ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0039",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0040",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Income Certificate application at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0041",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Building Plan Sanction?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0042",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0043",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Khata Transfer ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0044",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0045",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Water Connection application at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0046",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Caste Certificate?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0047",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0048",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Income Certificate ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0049",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0050",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Encumbrance Certificate application at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0051",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Khata Transfer?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0052",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0053",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Water Connection ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0054",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0055",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide current processing stage and desk-level pendency status of my Ration Card application at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0056",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "What is the exact queue status and desk stage update for file submitted under Income Certificate?"
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0057",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply current pendency status and current desk stage of application submitted for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0058",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿದ Encumbrance Certificate ಅರ್ಜಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0059",
+      "category": "FILE_STATUS",
+      "is_transparency_related": true,
+      "template_family": "rti_fs_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide present status stage and pending desk verification update for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0060",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Driving License exceeded Sakala SLA at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0061",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0062",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Caste Certificate applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0063",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Ration Card ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0064",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0065",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Building Plan Sanction exceeded Sakala SLA at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0066",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0067",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Khata Transfer applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0068",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Driving License ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0069",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0070",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Caste Certificate exceeded Sakala SLA at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0071",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0072",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Income Certificate applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0073",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Building Plan Sanction ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0074",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0075",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Khata Transfer exceeded Sakala SLA at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0076",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0077",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Water Connection applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0078",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Caste Certificate ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0079",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0080",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Income Certificate exceeded Sakala SLA at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0081",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0082",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Encumbrance Certificate applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0083",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Khata Transfer ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0084",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0085",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Water Connection exceeded Sakala SLA at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0086",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0087",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Ration Card applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0088",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Income Certificate ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0089",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0090",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Encumbrance Certificate exceeded Sakala SLA at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0091",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0092",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Driving License applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0093",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Water Connection ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0094",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0095",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Ration Card exceeded Sakala SLA at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0096",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0097",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Building Plan Sanction applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0098",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Encumbrance Certificate ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0099",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0100",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Driving License exceeded Sakala SLA at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0101",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0102",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Caste Certificate applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0103",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Ration Card ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0104",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0105",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Building Plan Sanction exceeded Sakala SLA at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0106",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0107",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Khata Transfer applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0108",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Driving License ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0109",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0110",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Caste Certificate exceeded Sakala SLA at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0111",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0112",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Income Certificate applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0113",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Building Plan Sanction ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0114",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0115",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain total processing days elapsed and reasons why Khata Transfer exceeded Sakala SLA at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0116",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide delayed application count and overdue delay duration statistics for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0117",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Explain delay causes for overdue Water Connection applications exceeding Sakala deadline days."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0118",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Caste Certificate ಸೇವೆಯಲ್ಲಿ ಉಂಟಾದ ವಿಳಂಬದ ಕುರಿತು ವಿವರವಾದ ಮಾಹಿತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0119",
+      "category": "PROCESSING_DELAY",
+      "is_transparency_related": true,
+      "template_family": "rti_pd_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply statistics of delayed cases and Sakala overdue deadline duration at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0120",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0121",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0122",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0123",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0124",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0125",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0126",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0127",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0128",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0129",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0130",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0131",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0132",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0133",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0134",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0135",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0136",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0137",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0138",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0139",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0140",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0141",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0142",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0143",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0144",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0145",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0146",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0147",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0148",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0149",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0150",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0151",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0152",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0153",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0154",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0155",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0156",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0157",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0158",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0159",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0160",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0161",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0162",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0163",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0164",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0165",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0166",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0167",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0168",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0169",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0170",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0171",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0172",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Driving License application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0173",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0174",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0175",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0176",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply certified copy of scrutiny sheet and written reasons for rejecting Income Certificate application."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0177",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide recorded inspection remarks and written grounds cited for rejecting file at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0178",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish written reasons and scrutiny remarks explaining dismissal of Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0179",
+      "category": "ADMIN_REASONS",
+      "is_transparency_related": true,
+      "template_family": "rti_ar_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide officer scrutiny remarks and recorded written grounds behind rejection notice."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0180",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0181",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0182",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0183",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0184",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0185",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0186",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0187",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0188",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0189",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0190",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0191",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0192",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0193",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0194",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0195",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0196",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0197",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0198",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0199",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0200",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0201",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0202",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0203",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0204",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0205",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0206",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0207",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0208",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0209",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0210",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0211",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0212",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0213",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0214",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0215",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0216",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0217",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0218",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0219",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0220",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0221",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0222",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0223",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0224",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0225",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0226",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0227",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0228",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0229",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0230",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0231",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0232",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0233",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Building Plan Sanction."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0234",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0235",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Khata Transfer file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0236",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish complete eOffice file movement register, inward dispatch log, and handling officer designations."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0237",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply date-wise file movement dispatch trail showing which desk held file for Water Connection."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0238",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide eOffice file movement dispatch register and desk transition log for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0239",
+      "category": "FILE_MOVEMENT",
+      "is_transparency_related": true,
+      "template_family": "rti_fm_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish inward and outward dispatch log tracking movement of Ration Card file across desks."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0240",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0241",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0242",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0243",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0244",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0245",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0246",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0247",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0248",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0249",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0250",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0251",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0252",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0253",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0254",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0255",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0256",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0257",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0258",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0259",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0260",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0261",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0262",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0263",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0264",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0265",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0266",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0267",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0268",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0269",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0270",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0271",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0272",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0273",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0274",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0275",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0276",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0277",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0278",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0279",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0280",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0281",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0282",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0283",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0284",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0285",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0286",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0287",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0288",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0289",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0290",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0291",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0292",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Driving License."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0293",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0294",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Caste Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0295",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Ration Card."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0296",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide notified checklist of mandatory documents, fee schedule, and official SOP rules for Income Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0297",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply citizen charter SOP guidelines, fee schedule, and appellate authority circular."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0298",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish official checklist of required documents and notified SOP rules for Encumbrance Certificate."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0299",
+      "category": "PROCEDURE_INFO",
+      "is_transparency_related": true,
+      "template_family": "rti_pi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide mandatory document checklist and prescribed fee SOP circular issued for Khata Transfer."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0300",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0301",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0302",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0303",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0304",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0305",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0306",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0307",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0308",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0309",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0310",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0311",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0312",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0313",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0314",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0315",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0316",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0317",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0318",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0319",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0320",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0321",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0322",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0323",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0324",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0325",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0326",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0327",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0328",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0329",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0330",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0331",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0332",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0333",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0334",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0335",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0336",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0337",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0338",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0339",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0340",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0341",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0342",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0343",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0344",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0345",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0346",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0347",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0348",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0349",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0350",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0351",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0352",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0353",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0354",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0355",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0356",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide Section 4(1)(b) proactive disclosure register and public grievance disposal audit report."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0357",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish monthly Sakala compliance disclosure audit report published by Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0358",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply proactive disclosure Section 4(1)(b) register and transparency audit compliance summary."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0359",
+      "category": "ADMIN_TRANSPARENCY",
+      "is_transparency_related": true,
+      "template_family": "rti_at_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide public grievance disposal disclosure audit register maintained under RTI Section 4."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0360",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0361",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0362",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0363",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0364",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0365",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0366",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0367",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0368",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0369",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0370",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0371",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0372",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0373",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0374",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0375",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0376",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0377",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0378",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0379",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0380",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0381",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0382",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0383",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0384",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0385",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0386",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0387",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0388",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0389",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0390",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0391",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0392",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0393",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0394",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0395",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0396",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0397",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0398",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0399",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0400",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0401",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo BBMP East Zonal Office."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0402",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0403",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0404",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Taluk Office Bengaluru North ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0405",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0406",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Tahsildar Office Mysuru Rural."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0407",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0408",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0409",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo BBMP East Zonal Office ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0410",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0411",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Food & Civil Supplies Hubballi."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0412",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0413",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0414",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Tahsildar Office Mysuru Rural ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0415",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_1",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide annual office telephone directory, sanctioned staff strength list, and building maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0416",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_2",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Supply list of training workshops conducted and stationery procurement budget totals at Demo Taluk Office Bengaluru North."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0417",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_3",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Furnish annual sanctioned staff roster directory and office maintenance budget booklet."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0418",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_4",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Provide office telephone directory, building upkeep budget booklet, and annual workshop roster."
+    },
+    {
+      "synthetic_id": "SYN-ML-RTI-0419",
+      "category": "GENERAL_INFO",
+      "is_transparency_related": false,
+      "template_family": "rti_gi_kn",
+      "source_classification": "SYNTHETIC_DEMONSTRATION",
+      "text": "Demo Food & Civil Supplies Hubballi ಕಚೇರಿಯ ವಾರ್ಷಿಕ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿ ಹಾಗೂ ಬಜೆಟ್ ಪುಸ್ತಕದ ಪ್ರತಿ ನೀಡಿ."
+    }
+  ]
+}

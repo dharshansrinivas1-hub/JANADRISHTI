@@ -1,0 +1,52 @@
+{
+  "evaluated_at": "2026-12-09T12:17:24.627254+00:00",
+  "dataset_note": "Independent 60-question holdout evaluation suite (H001-H060), disjoint from Phase 9 Q001-Q100.",
+  "total_questions": 60,
+  "total_passed": 60,
+  "overall_pass_rate_pct": 100.0,
+  "median_ms": 0.43,
+  "p95_ms": 125.11,
+  "by_group": {
+    "LANGUAGE_DETECTION": {
+      "total": 12,
+      "passed": 12,
+      "failed_ids": [],
+      "pass_rate_pct": 100.0,
+      "median_ms": 0.01,
+      "p95_ms": 0.02
+    },
+    "SAKALA_ENGINE": {
+      "total": 12,
+      "passed": 12,
+      "failed_ids": [],
+      "pass_rate_pct": 100.0,
+      "median_ms": 0.33,
+      "p95_ms": 0.68
+    },
+    "GRIEVANCE_ROUTING": {
+      "total": 12,
+      "passed": 12,
+      "failed_ids": [],
+      "pass_rate_pct": 100.0,
+      "median_ms": 14.43,
+      "p95_ms": 26.0
+    },
+    "MULTILINGUAL_RAG": {
+      "total": 12,
+      "passed": 12,
+      "failed_ids": [],
+      "pass_rate_pct": 100.0,
+      "median_ms": 25.8,
+      "p95_ms": 26.23
+    },
+    "SECURITY_AUTHORIZATION": {
+      "total": 12,
+      "passed": 12,
+      "failed_ids": [],
+      "pass_rate_pct": 100.0,
+      "median_ms": 0.07,
+      "p95_ms": 492.18
+    }
+  },
+  "failed_cases": []
+}

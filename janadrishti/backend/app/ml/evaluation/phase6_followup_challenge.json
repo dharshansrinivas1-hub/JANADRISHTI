@@ -1,0 +1,54 @@
+{
+  "leakage_and_partition_audit": {
+    "template_family_overlap_train_val": 0,
+    "template_family_overlap_train_test": 0,
+    "exact_text_hash_overlap_train_test": 0,
+    "total_test_records": 281,
+    "unique_test_surface_texts": 137,
+    "avg_surface_repetitions_per_test_item": 2.05,
+    "test_language_counts": {
+      "en": 266,
+      "kn": 15
+    },
+    "validation_language_counts": {
+      "kn": 84,
+      "en": 165,
+      "te": 17,
+      "mr": 15
+    },
+    "concept_hint_feature_effect_on_v2_test": {
+      "with_hints_test_macro_f1": 1.0,
+      "without_hints_test_macro_f1": 0.6953
+    },
+    "diagnosis": "No train/test template_family or raw-text hash overlap occurred, and TF-IDF + SVM were fit strictly on Train. However, Test=1.0000 vs Val=0.7191 occurred due to: (1) low unique template diversity inside Test (avg high repetition per held-out phrasing), (2) _MULTILINGUAL_CONCEPT_HINTS mapping common words directly to category-aligned ml_* tokens across all splits, and (3) non-English minority scripts (hi/ta/te/ur/ml/mr/kn-latn) disproportionately landing in Validation rather than Test."
+  },
+  "separately_authored_challenge_evaluation": {
+    "sample_size": 36,
+    "categories_covered": 12,
+    "with_concept_hints": {
+      "accuracy": 0.8333,
+      "macro_f1": 0.831
+    },
+    "without_concept_hints_pure_tfidf_ablation": {
+      "accuracy": 0.7222,
+      "macro_f1": 0.7246
+    },
+    "per_language": {
+      "en": {
+        "count": 12,
+        "accuracy_with_hints": 0.75,
+        "accuracy_no_hints_ablation": 0.6667
+      },
+      "kn": {
+        "count": 12,
+        "accuracy_with_hints": 0.8333,
+        "accuracy_no_hints_ablation": 0.6667
+      },
+      "kn-latn": {
+        "count": 12,
+        "accuracy_with_hints": 0.9167,
+        "accuracy_no_hints_ablation": 0.8333
+      }
+    }
+  }
+}
